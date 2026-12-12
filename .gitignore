@@ -1,0 +1,20 @@
+
+# Local environment and experiment outputs
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.npz
+*.mp4
+*.zip
+*.log
+data/
+checkpoints/
+outputs/
+wandb/
+.env
+.env.*
